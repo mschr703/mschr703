@@ -3528,6 +3528,11 @@
           "date": "2026-12-05",
           "count": 90,
           "level": "THIRD_QUARTILE"
+        },
+        {
+          "date": "2026-12-06",
+          "count": 0,
+          "level": "NONE"
         }
       ]
     }

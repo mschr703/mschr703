@@ -1832,7 +1832,7 @@
       ]
     },
     "2026": {
-      "total": 1734,
+      "total": 1884,
       "days": [
         {
           "date": "2026-01-01",
@@ -2212,7 +2212,7 @@
         {
           "date": "2026-03-17",
           "count": 74,
-          "level": "SECOND_QUARTILE"
+          "level": "THIRD_QUARTILE"
         },
         {
           "date": "2026-03-18",
@@ -3512,7 +3512,7 @@
         {
           "date": "2026-12-02",
           "count": 111,
-          "level": "THIRD_QUARTILE"
+          "level": "FOURTH_QUARTILE"
         },
         {
           "date": "2026-12-03",
@@ -3546,8 +3546,13 @@
         },
         {
           "date": "2026-12-09",
-          "count": 0,
-          "level": "NONE"
+          "count": 4,
+          "level": "FIRST_QUARTILE"
+        },
+        {
+          "date": "2026-12-10",
+          "count": 146,
+          "level": "FOURTH_QUARTILE"
         }
       ]
     }

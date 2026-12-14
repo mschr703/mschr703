@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320"
+     role="img" aria-labelledby="banner-title banner-description">
+  <title id="banner-title">Maxim · @mschr703</title>
+  <desc id="banner-description">Pixel art of a misty mountain lake with one lit cabin at night.</desc>
+
+  <defs>
+    <clipPath id="banner-edge">
+      <rect x="1" y="1" width="1198" height="318" rx="18"/>
+    </clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0b1117"/>
+      <stop offset=".58" stop-color="#19242d"/>
+      <stop offset="1" stop-color="#3b4a51"/>
+    </linearGradient>
+    <radialGradient id="moonlight">
+      <stop stop-color="#a5b6b6" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#a5b6b6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#2a3942"/>
+      <stop offset="1" stop-color="#101a21"/>
+    </linearGradient>
+    <linearGradient id="name-backdrop">
+      <stop stop-color="#0c141b"/>
+      <stop offset=".24" stop-color="#0c141b" stop-opacity=".96"/>
+      <stop offset=".49" stop-color="#0c141b" stop-opacity=".62"/>
+      <stop offset=".69" stop-color="#0c141b" stop-opacity="0"/>
+    </linearGradient>
+    <path id="letter-m" d="M0 0h1v1h1v1H1v5H0zM4 0h1v7H4V2H3V1h1zM2 2h1v2H2z"/>
+    <path id="letter-a" fill-rule="evenodd" d="M1 0h3v1h1v6H4V4H1v3H0V1h1zM1 1h3v2H1z"/>
+    <path id="letter-x" d="M0 0h1v1h1v1h1V1h1V0h1v2H4v1H3v1h1v1h1v2H4V6H3V5H2v1H1v1H0V5h1V4h1V3H1V2H0z"/>
+    <path id="letter-i" d="M0 0h5v1H3v5h2v1H0V6h2V1H0z"/>
+    <g id="maxim">
+      <use href="#letter-m"/>
+      <use href="#letter-a" x="6"/>
+      <use href="#letter-x" x="12"/>
+      <use href="#letter-i" x="18"/>
+      <use href="#letter-m" x="24"/>
+    </g>
+  </defs>
+
+  <style>
+    .mist { animation: drift 18s ease-in-out infinite alternate; }
+    @keyframes drift { to { transform: translateX(36px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .mist { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#banner-edge)">
+    <path fill="url(#sky)" d="M0 0h1200v320H0z"/>
+    <ellipse cx="948" cy="90" rx="166" ry="106" fill="url(#moonlight)"/>
+
+    <g shape-rendering="crispEdges">
+      <g fill="#9faeb3" opacity=".48">
+        <path d="M488 42h2v2h-2zM598 32h2v2h-2zM635 113h2v2h-2zM740 27h2v2h-2zM800 66h2v2h-2zM852 31h2v2h-2zM1086 110h2v2h-2zM1136 64h2v2h-2zM1176 99h2v2h-2z"/>
+      </g>
+
+      <!-- Moon behind low clouds -->
+      <path fill="#a3adab" d="M929 55h37v5h12v8h8v11h5v24h-5v11h-8v8h-12v5h-37v-5h-12v-8h-8v-11h-5V79h5V68h8V60h12z"/>
+      <path fill="#8b9999" d="M904 94h11v10h10v7h48v-7h8v-9h10v8h-5v11h-8v8h-12v5h-37v-5h-12v-8h-8v-11h-5z"/>
+      <path fill="#7a898b" opacity=".62" d="M920 77h10v5h-10zM931 71h7v5h-7zM958 93h13v6h-13z"/>
+      <path fill="#a3b0b5" opacity=".14" d="M694 112h100v3H678v-3zM842 112h173v3H842zM1014 151h154v3h-154zM1074 159h58v3h-58z"/>
+
+      <!-- Alpine ridges -->
+      <path fill="#34444d" d="M420 252v-20h42v-17h34v-15h28v-19h28v-18h24v-19h24v-16h19v-14h15v14h19v14h20v18h21v15h34v14h22v12h32v14h40v14h36v23z"/>
+      <path fill="#1c2b34" d="M565 252v-16h44v-15h31v-15h24v-16h21v-20h21v-20h20v-18h20v-13h16v15h18v15h19v17h22v18h24v18h26v14h30v18h43v18z"/>
+      <path fill="#4b5e69" d="M685 170h21v-20h20v-18h20v-13h16v15h18v15h19v17h-27v-7h-16v-12h-14v13h-16v10h-17v8h-24z"/>
+      <path fill="#71838a" d="M726 132h20v-13h16v15h18v15h-24v-12h-14v13h-16z"/>
+      <path fill="#2d414c" d="M801 250v-19h33v-10h26v-16h26v-17h24v-19h24v-19h22v-14h19v-19h21v-15h17v14h18v16h25v18h20v18h24v16h26v15h31v12h43v39z"/>
+      <path fill="#4a5d66" d="M910 188v-19h24v-19h22v-14h19v-19h21v-15h17v14h18v16h25v18h20v18h-28v-12h-22v-11h-15v-13h-17v15h-22v14h-21v15h-24v12z"/>
+      <path fill="#74858a" d="M956 150v-14h19v-19h21v-15h17v14h18v16h25v13h-29v-9h-16v-11h-15v14h-19v11z"/>
+      <path fill="#17252e" d="M888 252v-14h34v-12h30v-14h30v-15h25v-15h26v-13h22v-15h21v-12h18v13h20v14h24v18h25v13h37v52z"/>
+      <path fill="#354a55" d="M1007 197v-15h26v-13h22v-15h21v-12h18v13h20v14h24v18h-24v-10h-21v-13h-16v12h-21v11h-24v10z"/>
+
+      <path fill="url(#lake)" d="M0 244h1200v76H0z"/>
+      <path fill="#53656c" opacity=".38" d="M693 246h414v3H693zM767 257h269v2H767zM812 269h161v2H812zM867 282h72v2h-72zM940 292h61v2h-61z"/>
+      <path fill="#95a0a1" opacity=".25" d="M880 248h136v2H880zM899 256h89v2h-89zM916 268h62v2h-62z"/>
+
+      <g class="mist" fill="#98a6a9" opacity=".22">
+        <path d="M717 225h106v2H717zM783 232h139v2H783zM858 240h219v2H858zM636 254h170v2H636zM750 264h165v2H750z"/>
+      </g>
+
+      <!-- Shore and pine silhouettes -->
+      <path fill="#111a21" d="M0 247h155v12h214v15h155v13h133v12h-49v9h-67v12H0zM1200 252h-73v11h-57v13h-63v12h32v12h-35v20h196z"/>
+      <path fill="#20303a" d="M1039 288h43v-13h50v-13h68v9h-51v15h-56v10h-54z"/>
+      <path fill="#0b1419" d="M1140 266v-17h-18v-9h7v-11h7v-10h8v-13h8v13h8v10h7v11h8v9h-18v17zM1183 265v-13h-15v-9h7v-10h6v-12h8v12h7v10h4v9h-8v13zM1058 283v-12h-12v-8h5v-10h6v-11h7v11h6v10h6v8h-12v12z"/>
+      <path fill="#0d161b" d="M1090 275v-12h-3v-3h5v-4h6v-4h8v4h6v4h5v3h-4v12z"/>
+      <path fill="#ae9769" d="M1096 264h6v5h-6z"/>
+    </g>
+
+    <path fill="url(#name-backdrop)" d="M0 0h1200v320H0z"/>
+
+    <g shape-rendering="crispEdges">
+      <use href="#maxim" transform="translate(89 102) scale(12)" fill="#080e13"/>
+      <use href="#maxim" transform="translate(84 96) scale(12)" fill="#e1e8e7"/>
+    </g>
+    <path d="m86 220 9 7-9 7" fill="none" stroke="#879d9d" stroke-width="3"/>
+    <text x="109" y="235" fill="#a7b6b8" font-family="Consolas, Menlo, monospace"
+          font-size="23" letter-spacing="1.5">@mschr703</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="#35464e" stroke-width="2"/>
+</svg>

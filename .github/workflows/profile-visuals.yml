@@ -1,0 +1,95 @@
+name: Update profile visuals
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-visuals.yml
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Animate the contribution calendar
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ github.token }}
+          outputs: |
+            dist/snake-light.svg?palette=github-light&color_snake=#477067
+            dist/snake-dark.svg?palette=github-dark&color_snake=#a3bfb3
+
+      - name: Publish snake SVGs
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
+        with:
+          build_dir: dist
+          target_branch: profile-snake
+          keep_history: true
+          commit_message: Update contribution snake
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Generate GitHub stats card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          path: dist/stats.svg
+          core_version: ""
+          fail_on_error: "true"
+          options: |
+            {
+              "theme": "github_dark",
+              "bg_color": "0B1B2B",
+              "border_color": "2F4B60",
+              "title_color": "ACFCE2",
+              "text_color": "E7F3F8",
+              "icon_color": "6CE4BD",
+              "show_icons": true,
+              "hide_rank": true
+            }
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          path: dist/top-languages.svg
+          core_version: ""
+          fail_on_error: "true"
+          options: |
+            {
+              "theme": "github_dark",
+              "bg_color": "0B1B2B",
+              "border_color": "2F4B60",
+              "title_color": "ACFCE2",
+              "text_color": "E7F3F8",
+              "layout": "compact",
+              "langs_count": 6
+            }
+
+      - name: Publish stats SVGs
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
+        with:
+          build_dir: dist
+          target_branch: profile-assets
+          keep_history: true
+          commit_message: Update profile stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

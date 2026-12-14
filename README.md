@@ -14,14 +14,6 @@ A local Windows app for planning work, running coding assistants and reviewing c
 
 [Repository](https://github.com/mschr703/branchloom) · [Latest release](https://github.com/mschr703/branchloom/releases/latest)
 
-### [Jarvis Local](https://github.com/mschr703/jarvis-local-assistant)
-
-A German-language Windows assistant with chat, document search, tasks and reminders.
-
-## Stack
-
-TypeScript · Python · JavaScript · React · Electron · Git
-
 ## GitHub Stats
 
 <div align="center">

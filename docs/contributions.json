@@ -1832,7 +1832,7 @@
       ]
     },
     "2026": {
-      "total": 5229,
+      "total": 5393,
       "days": [
         {
           "date": "2026-01-01",
@@ -3596,12 +3596,22 @@
         },
         {
           "date": "2026-12-19",
-          "count": 13,
+          "count": 14,
           "level": "FIRST_QUARTILE"
         },
         {
           "date": "2026-12-20",
-          "count": 67,
+          "count": 96,
+          "level": "FIRST_QUARTILE"
+        },
+        {
+          "date": "2026-12-21",
+          "count": 69,
+          "level": "FIRST_QUARTILE"
+        },
+        {
+          "date": "2026-12-22",
+          "count": 65,
           "level": "FIRST_QUARTILE"
         }
       ]

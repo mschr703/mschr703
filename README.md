@@ -6,13 +6,13 @@
 
 ## Projects
 
-### [Branchloom](https://github.com/mschr703/branchloom)
+### [Branchloom](https://gitbranchloom.com/)
 
-A local Windows app for planning work, running coding assistants and reviewing changes. **Early preview.**
+Plan a feature on Windows 11, run Codex CLI and Claude Code in separate Git worktrees, then review each diff before merging. **Early preview.**
 
-[![Branchloom board with synthetic sample tasks](https://raw.githubusercontent.com/mschr703/branchloom/main/docs/assets/branchloom-board.png)](https://github.com/mschr703/branchloom)
+[![Try the Branchloom board with sample tasks in your browser](https://raw.githubusercontent.com/mschr703/branchloom/main/docs/assets/branchloom-board.png)](https://gitbranchloom.com/demo/)
 
-[Repository](https://github.com/mschr703/branchloom) · [Latest release](https://github.com/mschr703/branchloom/releases/latest)
+[Try the browser demo](https://gitbranchloom.com/demo/) · [Repository](https://github.com/mschr703/branchloom) · [Windows release](https://github.com/mschr703/branchloom/releases/latest)
 
 ## GitHub Stats
 

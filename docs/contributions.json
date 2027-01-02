@@ -3662,11 +3662,16 @@
       ]
     },
     "2027": {
-      "total": 50,
+      "total": 330,
       "days": [
         {
           "date": "2027-01-01",
-          "count": 50,
+          "count": 192,
+          "level": "FOURTH_QUARTILE"
+        },
+        {
+          "date": "2027-01-02",
+          "count": 138,
           "level": "FOURTH_QUARTILE"
         }
       ]
